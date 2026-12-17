@@ -40,3 +40,5 @@ Both definitions are from Eisenhower et al.
 - [[design-variables]]
 - [[surrogate-models]]
 - [[building-design-optimization]]
+- [[algorithms-for-optimization-of-building-design]]
+- [[optimization-in-the-design-process]]

@@ -48,3 +48,7 @@ The review groups methods into three types (source: buildingg_design_review.pdf)
 - [[building-optimization-tools]]
 - [[building-design-optimization]]
 - [[objective-functions]]
+- [[algorithms-for-optimization-of-building-design]]
+- [[direct-search-methods]]
+- [[genopt]]
+- [[thermal-comfort]]

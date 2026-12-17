@@ -13,9 +13,9 @@
 ## YYYY-MM-DD: Ingest "Source title" (Author et al. YYYY)
 
 - Source: `raw/filename.pdf` (venue; DOI ...). BibTeX fetched from doi.org.
-- Created source summary: [[source-page-name]].
-- Created concept pages: [[concept-a]], [[concept-b]].
-- Updated: [[concept-c]] (what changed).
+- Created source summary: source-page-name.
+- Created concept pages: concept-a, concept-b.
+- Updated: concept-c (what changed).
 - Flagged: claims needing verification, contradictions, errors in the source.
 - Still open: questions this source raised but did not answer.
 -->
@@ -37,3 +37,12 @@
 - Updated: [[building-design-optimization]] (new "Limits of measurement" section linking to [[measurement-and-animism]]); [[index]] (new section "Architecture, land and memory").
 - Flagged: the article is sponsored content (Buildner, the awards sponsor), so it is promotional, not critical. Project impacts are stated intentions, not outcomes. The links between the optimization review and AD—WO are wiki synthesis, labelled as such. The general definition on [[adaptive-reuse]] and the extra facts on [[public-land-survey-system]] need verification.
 - Still open: the article gives few design details for Bole Rwanda, the Heinz Architectural Center or Albina Riverside (status, dates, built vs. proposed for the latter two).
+
+## 2026-12-17: Lint and fixes
+
+- Fixed: [[multi-objective-optimization]] overstated NSGA-II as "the most widely used" and had no citation; now "one of the most popular", with a citation, matching the source and [[genetic-algorithms]].
+- Flagged as possibly outdated (2014 state of the field): [[algorithms-for-optimization-of-building-design]], [[building-optimization-tools]], [[surrogate-models]], [[genopt]].
+- Made every "Related pages" link two-way, and linked concept pages to their source summaries.
+- Created stub pages: [[thermal-comfort]], [[life-cycle-cost]], [[genopt]]; linked them from [[objective-functions]], [[building-optimization-tools]], [[particle-swarm-optimization]] and [[hybrid-optimization-algorithms]].
+- Removed link brackets from the example placeholders at the top of this log, so they no longer appear as dangling nodes.
+- Still open: no page yet for energyplus, pareto-front, bim, gunters-chain or emanuel-admassu; "needs verification" claims on [[adaptive-reuse]] and [[public-land-survey-system]] still lack a source; index and log are treated as exempt from the "Related pages" rule.

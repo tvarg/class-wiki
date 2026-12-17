@@ -63,3 +63,8 @@ A building design optimization has at least four steps (source: buildingg_design
 - [[sensitivity-analysis]]
 - [[optimization-in-the-design-process]]
 - [[measurement-and-animism]]
+- [[building-performance-simulation]]
+- [[design-variables]]
+- [[designing-the-immeasurable]]
+- [[genetic-algorithms]]
+- [[objective-functions]]

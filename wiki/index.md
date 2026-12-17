@@ -18,6 +18,8 @@
 - [[building-design-optimization]]: what building design optimization is, why it's used, its limits and typical workflow.
 - [[multi-objective-optimization]]: the weighted-sum and Pareto-front approaches for conflicting goals.
 - [[objective-functions]]: common targets such as energy, life-cycle cost, CO₂ and thermal comfort (PMV).
+- [[thermal-comfort]]: PMV-based comfort measures used as optimization objectives (stub).
+- [[life-cycle-cost]]: investment plus running costs, discounted to present value, as an objective (stub).
 - [[design-variables]]: typical variables, discrete vs. continuous, and how problem size affects run time.
 - [[sensitivity-analysis]]: sensitivity and uncertainty analysis used to shrink the problem.
 
@@ -33,6 +35,7 @@
 - [[building-performance-simulation]]: EnergyPlus, TRNSYS, IDA-ICE and others, and the issues they raise for optimization.
 - [[surrogate-models]]: ANN and SVR meta-models that stand in for expensive simulations.
 - [[building-optimization-tools]]: GenOpt, BEopt, MATLAB, modeFRONTIER and others, plus a wish list for future tools.
+- [[genopt]]: the generic LBNL optimizer, its coupling to simulators, and its built-in algorithms (stub).
 
 ## Design practice
 

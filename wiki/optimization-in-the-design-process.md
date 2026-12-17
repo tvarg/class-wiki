@@ -42,3 +42,4 @@ Energy-efficiency gains often pay for an optimization study, especially for larg
 - [[building-optimization-tools]]
 - [[surrogate-models]]
 - [[sensitivity-analysis]]
+- [[algorithms-for-optimization-of-building-design]]

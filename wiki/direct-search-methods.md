@@ -39,3 +39,7 @@
 - [[genetic-algorithms]]
 - [[particle-swarm-optimization]]
 - [[building-performance-simulation]]
+- [[algorithms-for-optimization-of-building-design]]
+- [[building-optimization-tools]]
+- [[genopt]]
+- [[surrogate-models]]

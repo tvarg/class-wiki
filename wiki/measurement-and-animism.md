@@ -41,3 +41,6 @@ The optimization review itself points to a similar limit when it quotes Peippo e
 - [[ghebbi]]
 - [[building-design-optimization]]
 - [[objective-functions]]
+- [[adaptive-reuse]]
+- [[designing-the-immeasurable]]
+- [[algorithms-for-optimization-of-building-design]]

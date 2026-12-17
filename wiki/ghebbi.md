@@ -26,3 +26,4 @@ The ghebbi shows how AD—WO carries an idea from installation into building des
 - [[ad-wo]]
 - [[alternative-representation]]
 - [[measurement-and-animism]]
+- [[designing-the-immeasurable]]

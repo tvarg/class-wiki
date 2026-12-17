@@ -35,7 +35,7 @@ The review names artificial neural networks (ANN), genetic programming, Bayesian
 ## Trade-offs
 
 - Training needs a detailed model run repeatedly. The number of evaluations is probably as large as, or larger than, coupling the optimizer directly to a simulator (source: buildingg_design_review.pdf).
-- Expert knowledge of AI is needed, so the approach was still uncommon among practising designers (source: buildingg_design_review.pdf).
+- Expert knowledge of AI is needed, so the approach was still uncommon among practising designers (source: buildingg_design_review.pdf). **Possibly outdated**: this describes the field as of the 2014 review and needs checking against newer sources.
 - Useful for building-control problems, where an immediate result is needed, and for large design problems with many local minima (source: buildingg_design_review.pdf).
 - The authors judge it is probably faster to optimize directly on the detailed model, which is expected to be available anyway in the later design stages (source: buildingg_design_review.pdf).
 - Future tools should be able to create and train surrogate models (source: buildingg_design_review.pdf).
@@ -45,3 +45,7 @@ The review names artificial neural networks (ANN), genetic programming, Bayesian
 - [[building-performance-simulation]]
 - [[building-design-optimization]]
 - [[direct-search-methods]]
+- [[algorithms-for-optimization-of-building-design]]
+- [[building-optimization-tools]]
+- [[optimization-in-the-design-process]]
+- [[sensitivity-analysis]]

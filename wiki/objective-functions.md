@@ -14,12 +14,16 @@ Designers usually try to minimize initial or operating cost, and sometimes life-
 
 ### Thermal comfort
 
+See [[thermal-comfort]].
+
 - Often based on Fanger's predicted mean vote (PMV), the most common comfort metric (source: buildingg_design_review.pdf).
 - Magnier & Haghighat used the mean absolute PMV, with a penalty on the number of hours where |PMV| > 0.5 (source: buildingg_design_review.pdf).
 - Asadi et al. used cumulative discomfort hours (|PMV| > 0.7). Griego et al. also used PMV (source: buildingg_design_review.pdf).
 - Bouchlaghem tested six custom comfort-based objectives. Stavrakakis et al. evaluated four comfort measures for natural ventilation (source: buildingg_design_review.pdf).
 
 ### Life-cycle cost
+
+See [[life-cycle-cost]].
 
 Life-cycle cost covers the initial investment plus operation, maintenance and repair costs, multiplied by a discount-rate factor (source: buildingg_design_review.pdf). Wang et al. studied the trade-off between life-cycle cost and environmental impact (source: buildingg_design_review.pdf).
 
@@ -58,3 +62,8 @@ Usually no constraints are placed on the objective function. Magnier & Haghighat
 - [[multi-objective-optimization]]
 - [[design-variables]]
 - [[building-design-optimization]]
+- [[algorithms-for-optimization-of-building-design]]
+- [[building-performance-simulation]]
+- [[life-cycle-cost]]
+- [[measurement-and-animism]]
+- [[thermal-comfort]]

@@ -28,3 +28,4 @@ The system is AD—WO's main example of measurement as an extractive tool (sourc
 - [[measurement-and-animism]]
 - [[ad-wo]]
 - [[designing-the-immeasurable]]
+- [[alternative-representation]]

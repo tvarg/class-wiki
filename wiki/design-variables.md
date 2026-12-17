@@ -44,3 +44,4 @@
 - [[objective-functions]]
 - [[sensitivity-analysis]]
 - [[building-design-optimization]]
+- [[algorithms-for-optimization-of-building-design]]

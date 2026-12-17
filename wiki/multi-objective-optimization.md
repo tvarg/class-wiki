@@ -21,7 +21,7 @@ When there is more than one objective function, the problem becomes multi-criter
 - A solution is *Pareto optimal* (non-dominated) when no other feasible solution improves one objective without making at least one other worse. The set of these solutions is the *Pareto frontier*. With two objectives it can be drawn as a curve (source: buildingg_design_review.pdf).
 - **Pros:** shows the range of solutions and the trade-offs between objectives (source: buildingg_design_review.pdf).
 - **Cons:** can be less efficient and effective, as noted by Cao et al. (source: buildingg_design_review.pdf).
-- NSGA-II is the most widely used multi-objective algorithm in the reviewed papers. See [[genetic-algorithms]].
+- NSGA-II is one of the most popular multi-objective genetic algorithms in the reviewed papers (source: buildingg_design_review.pdf). See [[genetic-algorithms]].
 
 ## Decision-making
 
@@ -40,3 +40,6 @@ See [[objective-functions]] for more.
 - [[building-design-optimization]]
 - [[genetic-algorithms]]
 - [[objective-functions]]
+- [[algorithms-for-optimization-of-building-design]]
+- [[life-cycle-cost]]
+- [[thermal-comfort]]

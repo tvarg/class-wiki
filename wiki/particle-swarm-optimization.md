@@ -8,7 +8,7 @@
 
 ---
 
-- PSO is the most common of the "other" evolutionary algorithms (PSO, simulated annealing, ant colony) in building design. It is implemented in GenOpt (source: buildingg_design_review.pdf).
+- PSO is the most common of the "other" evolutionary algorithms (PSO, simulated annealing, ant colony) in building design. It is implemented in [[genopt]] (source: buildingg_design_review.pdf).
 - Rapone & Saro used PSO to optimize curtain-wall façades of office buildings (source: buildingg_design_review.pdf).
 - Hasan et al. combined PSO with Hooke–Jeeves to minimize the life-cycle cost of a detached house (source: buildingg_design_review.pdf).
 
@@ -24,3 +24,5 @@
 - [[hybrid-optimization-algorithms]]
 - [[direct-search-methods]]
 - [[building-optimization-tools]]
+- [[algorithms-for-optimization-of-building-design]]
+- [[genopt]]

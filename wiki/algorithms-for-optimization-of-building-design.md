@@ -24,7 +24,7 @@ Note: the raw file name contains a typo ("buildingg"); it is kept as-is because 
 
 - The review covers problems where the objective function (or part of it) is evaluated with whole-building performance simulation, usually on an annual basis. Structural design and building-controls optimization are excluded (source: buildingg_design_review.pdf).
 - Literature was found through ScienceDirect: a search for "Optimization AND Building" returned 1585 papers up to 2012, cut to 300 by title, and 66% of those were then removed because they dealt with controls or structural design (source: buildingg_design_review.pdf).
-- About 50% of the papers on these keywords appeared in the last 5 years before publication, so the field was young and growing (source: buildingg_design_review.pdf).
+- About 50% of the papers on these keywords appeared in the last 5 years before publication, so the field was young and growing (source: buildingg_design_review.pdf). **Possibly outdated**: this describes the field as of the 2014 review and needs checking against newer sources.
 
 ## Key takeaways
 
@@ -56,7 +56,7 @@ Studies cited in the review report energy or cost improvements (source: building
 
 ## Conclusions of the authors
 
-- Research on building design optimization was still small compared with research on building-control optimization (source: buildingg_design_review.pdf).
+- Research on building design optimization was still small compared with research on building-control optimization (source: buildingg_design_review.pdf). **Possibly outdated**: this describes the field as of the 2014 review and needs checking against newer sources.
 - An optimization study coupled to whole-building simulation is computationally expensive, so choosing an efficient algorithm matters (source: buildingg_design_review.pdf).
 - Optimization is used mostly in the preliminary design phase of new buildings and in retrofits (source: buildingg_design_review.pdf).
 - Expert judgment can be used to simplify the problem and shrink the search space (source: buildingg_design_review.pdf).
@@ -79,3 +79,7 @@ Studies cited in the review report energy or cost improvements (source: building
 - [[design-variables]]
 - [[sensitivity-analysis]]
 - [[optimization-in-the-design-process]]
+- [[genopt]]
+- [[life-cycle-cost]]
+- [[thermal-comfort]]
+- [[measurement-and-animism]]

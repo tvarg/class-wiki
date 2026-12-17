@@ -14,7 +14,7 @@ The usual procedure is to run a global algorithm to find a near-optimal solution
 
 ## Examples
 
-- **PSO + Hooke–Jeeves** in GenOpt, used by Hasan et al. for the life-cycle cost of a detached house (source: buildingg_design_review.pdf). See [[particle-swarm-optimization]].
+- **PSO + Hooke–Jeeves** in [[genopt]], used by Hasan et al. for the life-cycle cost of a detached house (source: buildingg_design_review.pdf). See [[particle-swarm-optimization]].
 - **A\* graph search + GA**, used by Juan et al. for renovation trade-offs (source: buildingg_design_review.pdf).
 - **CMA-ES/HDE** (covariance matrix adaptation evolution strategy plus hybrid differential evolution), used by Kämpf & Robinson for solar energy use (source: buildingg_design_review.pdf).
 - **Hamdy et al.:**
@@ -34,3 +34,6 @@ The usual procedure is to run a global algorithm to find a near-optimal solution
 - [[particle-swarm-optimization]]
 - [[direct-search-methods]]
 - [[building-optimization-tools]]
+- [[algorithms-for-optimization-of-building-design]]
+- [[genopt]]
+- [[life-cycle-cost]]

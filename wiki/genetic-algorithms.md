@@ -51,3 +51,5 @@ The review cites many applications (source: buildingg_design_review.pdf):
 - [[hybrid-optimization-algorithms]]
 - [[direct-search-methods]]
 - [[building-optimization-tools]]
+- [[algorithms-for-optimization-of-building-design]]
+- [[particle-swarm-optimization]]

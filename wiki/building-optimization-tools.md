@@ -23,7 +23,7 @@ These are flexible but need advanced programming skills. Implementation details 
 
 ### 3. Special tools for building design
 
-- **GenOpt** (LBNL, Wetter) is a generic optimizer coupled with any simulator that uses text input and output (EnergyPlus, TRNSYS, Dymola, IDA-ICE, DOE-2, Radiance) (source: buildingg_design_review.pdf).
+- **[[genopt]]** (LBNL, Wetter) is a generic optimizer coupled with any simulator that uses text input and output (EnergyPlus, TRNSYS, Dymola, IDA-ICE, DOE-2, Radiance) (source: buildingg_design_review.pdf).
   - Built-in algorithms: Golden Section, Fibonacci, Nelder–Mead, Discrete Armijo, Hooke–Jeeves, Coordinate Search, PSO, and hybrid PSO + Hooke–Jeeves (source: buildingg_design_review.pdf).
   - Written in Java and extensible. The review's authors added a simple GA, NSGA-II and a parallel pattern search (source: buildingg_design_review.pdf).
   - Supports parallel processing, filtering of duplicate evaluations, a mesh generator and parametric runs (source: buildingg_design_review.pdf).
@@ -32,7 +32,7 @@ These are flexible but need advanced programming skills. Implementation details 
 - **GENE_ARCH** (Caldas) is a micro-GA and Pareto-GA generative design system using DOE-2 (source: buildingg_design_review.pdf).
 - **ParaGen** (Turrin et al.) combines parametric modelling, simulation and a GA to explore design alternatives (source: buildingg_design_review.pdf).
 - Others: Charron & Athienitis (GA with TRNSYS), Tuhus-Dubrow & Krarti (MATLAB GA with DOE-2), Lee (CFD with a multi-island GA) (source: buildingg_design_review.pdf).
-- **Commercial:** IES and DesignBuilder had recently added optimizers, with no implementation details published (source: buildingg_design_review.pdf).
+- **Commercial:** IES and DesignBuilder had recently added optimizers, with no implementation details published (source: buildingg_design_review.pdf). **Possibly outdated**: this describes the field as of the 2014 review and needs checking against newer sources.
 
 Most tools in category 3 are GAs coupled to a whole-building simulation program (source: buildingg_design_review.pdf).
 
@@ -48,7 +48,8 @@ For everyday use by a design team (source: buildingg_design_review.pdf):
 
 ## Future wish list
 
-The review lists features for future tools (source: buildingg_design_review.pdf):
+The review lists features for future tools (source: buildingg_design_review.pdf). **Possibly outdated**: this describes the field as of the 2014 review and needs checking against newer sources. Some of these features may now exist in current tools.
+
 
 - **Algorithms:**
   - many algorithm types plus multi-objective options
@@ -78,3 +79,7 @@ The review lists features for future tools (source: buildingg_design_review.pdf)
 - [[direct-search-methods]]
 - [[hybrid-optimization-algorithms]]
 - [[surrogate-models]]
+- [[algorithms-for-optimization-of-building-design]]
+- [[building-design-optimization]]
+- [[genopt]]
+- [[optimization-in-the-design-process]]
