@@ -8,7 +8,9 @@
 .DS_Store
 Thumbs.db
 
-# Optional: uncomment to keep your source files out of git (e.g. copyrighted PDFs)
-# raw/*
-# !raw/.gitkeep
-# !raw/assets/
+# Source files stay local only (copyrighted PDFs and articles); the repo is public
+raw/*
+!raw/.gitkeep
+!raw/assets/
+raw/assets/*
+!raw/assets/.gitkeep
