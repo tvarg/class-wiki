@@ -11,6 +11,7 @@
 ## Sources
 
 - [[algorithms-for-optimization-of-building-design]]: Machairas et al. (2014), a review of algorithms, tools and targets for simulation-based building design optimization.
+- [[designing-the-immeasurable]]: ArchDaily (2026) profile of AD—WO's work on land, race and memory.
 
 ## Optimization fundamentals
 
@@ -36,3 +37,12 @@
 ## Design practice
 
 - [[optimization-in-the-design-process]]: the 6-step framework for using optimization during design.
+
+## Architecture, land and memory
+
+- [[ad-wo]]: the New York practice of Admassu and Wood, and its six projects.
+- [[measurement-and-animism]]: AD—WO's opposition of extractive measurement and immeasurable animism, plus links to optimization.
+- [[public-land-survey-system]]: the Jeffersonian Grid, Gunter's chain, and Indigenous displacement.
+- [[ghebbi]]: the Amharic porous compound and its use in the Venice installation and Bole Rwanda.
+- [[alternative-representation]]: tapestries, maps, materials and installations in place of standard drawings.
+- [[adaptive-reuse]]: reusing existing structures, e.g. Albina Riverside in Portland.

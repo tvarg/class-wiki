@@ -2,7 +2,7 @@
 
 **Summary**: Using mathematical optimization, usually coupled to building performance simulation, to search for building designs that best meet goals such as low energy use, low cost and good comfort.
 
-**Sources**: raw/buildingg_design_review.pdf
+**Sources**: raw/buildingg_design_review.pdf; raw/Designing the Immeasurable_ Inside AD—WO's Work on Land, Race, and Memory.md
 
 **Last updated**: 2026-12-17
 
@@ -39,6 +39,12 @@ Optimization only entered the architectural design process in the decade before 
 - Simulation code can produce non-linear, discontinuous outputs, which is why derivative-free methods are needed (source: buildingg_design_review.pdf). See [[direct-search-methods]] and [[genetic-algorithms]].
 - When the problem is small and evaluation is fast, the whole space can be searched, or an analytical solution can be found (source: buildingg_design_review.pdf).
 
+## Limits of measurement
+
+Optimization only captures what can be quantified. The review itself quotes Peippo et al.: optimization reflects "the state-of-the-art of readily quantifiable design options" and does not remove the subjective, creative side of design (source: buildingg_design_review.pdf).
+
+A stronger critique comes from [[ad-wo]], who argue that architecture's drive to make things measurable and legible is extractive and hides memory, history and lived experience (source: Designing the Immeasurable_ Inside AD—WO's Work on Land, Race, and Memory.md). The link between these two views is the wiki's own synthesis; see [[measurement-and-animism]].
+
 ## Typical workflow
 
 A building design optimization has at least four steps (source: buildingg_design_review.pdf):
@@ -56,3 +62,4 @@ A building design optimization has at least four steps (source: buildingg_design
 - [[surrogate-models]]
 - [[sensitivity-analysis]]
 - [[optimization-in-the-design-process]]
+- [[measurement-and-animism]]

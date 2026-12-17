@@ -28,3 +28,12 @@
 - Updated: [[index]] (replaced the topic placeholder with "building design" and added all pages in themed sections).
 - Flagged: the raw file name has a typo ("buildingg"); it was left unchanged because `raw/` is immutable. The reported savings (23–94%) come from different studies and baselines and should not be compared directly. The source is from 2014, so its tool and literature counts may be out of date.
 - Still open: no comparative algorithm study with IDA-ICE was found; the review gives no rules for choosing design variables and objectives; it is unclear whether later work (e.g. after 2014) changed the GA-vs-PSO-vs-hybrid picture.
+
+## 2026-12-17: Ingest "Designing the Immeasurable: Inside AD—WO's Work on Land, Race, and Memory" (Gamal 2026, ArchDaily)
+
+- Source: `raw/Designing the Immeasurable_ Inside AD—WO's Work on Land, Race, and Memory.md` (web clipping; https://www.archdaily.com/1190143/). Not a paper: no DOI, so no BibTeX fetched.
+- Created source summary: [[designing-the-immeasurable]].
+- Created concept pages: [[ad-wo]], [[measurement-and-animism]], [[public-land-survey-system]], [[ghebbi]], [[alternative-representation]], [[adaptive-reuse]].
+- Updated: [[building-design-optimization]] (new "Limits of measurement" section linking to [[measurement-and-animism]]); [[index]] (new section "Architecture, land and memory").
+- Flagged: the article is sponsored content (Buildner, the awards sponsor), so it is promotional, not critical. Project impacts are stated intentions, not outcomes. The links between the optimization review and AD—WO are wiki synthesis, labelled as such. The general definition on [[adaptive-reuse]] and the extra facts on [[public-land-survey-system]] need verification.
+- Still open: the article gives few design details for Bole Rwanda, the Heinz Architectural Center or Albina Riverside (status, dates, built vs. proposed for the latter two).
