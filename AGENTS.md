@@ -4,21 +4,9 @@ A personal knowledge base maintained by an LLM agent (Claude Code, Codex, or any
 
 ## Purpose
 
-<!-- EDIT THIS SECTION: describe your topic in one or two sentences. -->
-
-This wiki is a structured, interlinked knowledge base about **<YOUR TOPIC>**.
+This wiki is a structured, interlinked knowledge base about building design.
 
 The agent maintains the wiki. The human curates sources, asks questions, and guides the analysis.
-
-### Watch list (optional)
-
-<!-- Used by the `whats-new` scan. List the journals, preprint servers, organisations,
-     GitHub repos, keywords or people worth watching for this topic. Delete any line you don't need. -->
-
-- Journals / venues: <e.g. Nature, arXiv cs.CL>
-- Organisations / reports: <e.g. WHO, OECD>
-- Code and data: <e.g. key GitHub repos, packages, datasets>
-- Keywords: <e.g. "topic A", "topic B">
 
 ## Folder structure
 
