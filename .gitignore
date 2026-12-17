@@ -1,0 +1,14 @@
+# Obsidian: per-device state
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional: uncomment to keep your source files out of git (e.g. copyrighted PDFs)
+# raw/*
+# !raw/.gitkeep
+# !raw/assets/
